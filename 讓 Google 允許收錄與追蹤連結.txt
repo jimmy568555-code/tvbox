@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+    <!-- 設定瀏覽器分頁圖示與「加到主畫面」專屬桌面圖示 -->
+    <link rel="icon" type="image/png" href="ic_launcher.png">
+    <link rel="apple-touch-icon" href="ic_launcher.png">
+    <link rel="shortcut icon" type="image/png" href="ic_launcher.png">
+
+    <title>futuristic TV-BOX™️未來電視盒📺｜終生免費看 400+ 官方直播頻道</title>
+    <meta name="description" content="專為安卓電視盒、平板與手機打造的專屬桌面啟動器（TVBOX Launcher Pro）！免月租整合超過 400 個 YouTube 官方新聞、八點檔戲劇、綜藝、音樂與國際頻道，內建一鍵設成首頁、無廣告播放器切換與永久免費註冊解鎖。">
+    <meta name="author" content="Jimmy 吉米">
+    
+    <!-- 讓 Google 允許收錄與追蹤連結 -->
+    <meta name="robots" content="index, follow">
+    <!-- 日後若申請 Google Search Console，把驗證碼貼在這行下面 -->
+
+
+
+
+    <style>
+
+
