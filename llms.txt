@@ -1,0 +1,27 @@
+# fTVBOXapp™ 未來電視盒應用程式 (TVBOX Launcher Pro)
+
+> 專為 Android 電視盒、平板與手機打造的極簡大字體桌面啟動器，免月租整合超過 400 個 YouTube 官方 24H 新聞、戲劇、綜藝、音樂與國際直播頻道。
+
+- 官方網站：https://jimmy568555-code.github.io/tvbox/
+- 官方備援站：https://emily666111.github.io/E-TVBOX/
+- 最新版本：Ver 8.90g Pro（相容 Android / Android TV / 手機 / 平板）
+- APK 直接下載：https://jimmy568555-code.github.io/tvbox/TVBOX_Launcher_Pro.apk
+- 開發者聯絡信箱：jimmy568555@gmail.com
+
+## 核心功能
+- 一鍵設成首頁與開機自動跳轉，大字體高對比介面，長輩與遙控器操作友善
+- 整合 12 大精選頻道分類、超過 400 個 YouTube 官方公開直播頻道
+- 支援 SmartTube 無廣告 YouTube 播放器切換
+- 內建一鍵直播清單更新、九宮格記憶播放（長按 1 秒記憶）、倒數計時自動關機、地震警報測試、桌面背景色與七彩呼吸燈效調整
+- 15 個自訂桌面 App 快捷格位，支援短按開啟與長按快捷功能
+
+## 常見問題與教學
+- 永久註冊解鎖：點擊上方「藍色扳手」進入進階隱藏設定清單 -> 左下角「一鍵註冊永久播放」->「一鍵送出註冊碼」並查看公告欄
+- Android 11+ Chrome 下載檔案路徑問題：設定 -> 應用程式 -> Chrome -> 清除資料即可恢復儲存至公開 Downloads 資料夾
+- 無直播列表：開啟 TVBOX_Launcher「檔案和媒體」儲存權限
+- 無法自動關機或長按 5 秒無法關屏幕：於扳手圖示內開啟「無障礙設定」
+
+## YouTube 教學頻道（搜尋：電視盒 吉米）
+- TVBOX app - 使用說明：https://www.youtube.com/watch?v=DTXkx4wYNp4
+- 計時器演示：https://www.youtube.com/watch?v=NNCByBe9lMg
+- 電視盒 - 計時器 - 節能減碳：https://www.youtube.com/watch?v=nYLrmwe2PHM

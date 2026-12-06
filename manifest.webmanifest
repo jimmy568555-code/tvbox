@@ -1,0 +1,19 @@
+{
+  "name": "fTVBOXapp™ 未來電視盒應用程式 (TVBOX Launcher Pro)",
+  "short_name": "fTVBOXapp",
+  "description": "專為安卓電視盒、平板與手機打造的極簡大字體桌面啟動器，免費整合 400+ YouTube 官方直播頻道與 SmartTube 無廣告播放器切換。",
+  "start_url": "/tvbox/",
+  "scope": "/tvbox/",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#090d16",
+  "lang": "zh-TW",
+  "icons": [
+    {
+      "src": "ic_launcher.png",
+      "sizes": "790x841",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,9 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://jimmy568555-code.github.io/tvbox/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://jimmy568555-code.github.io/tvbox/desktop1.jpg</image:loc>
+      <image:title>fTVBOXapp™ TVBOX Launcher Pro 電視盒智慧桌面主視覺</image:title>
+      <image:caption>專為安卓電視盒、平板與手機打造的極簡大字體桌面啟動器</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jimmy568555-code.github.io/tvbox/futuristic.jpg</image:loc>
+      <image:title>futuristic TV-BOXapp™ 未來電視盒桌面視覺展示</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jimmy568555-code.github.io/tvbox/desktop.jpg</image:loc>
+      <image:title>TVBOX Launcher Ver 8.90g Pro 實機主桌面介面</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jimmy568555-code.github.io/tvbox/help.jpg</image:loc>
+      <image:title>TVBOX 系統操作方法：短按與長按隱藏秘技全功能圖解</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jimmy568555-code.github.io/tvbox/livetv.jpg</image:loc>
+      <image:title>一鍵直播頻道牆畫面（400+ YouTube 官方直播頻道）</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jimmy568555-code.github.io/tvbox/settings.jpg</image:loc>
+      <image:title>TVBOX 進階隱藏設定選單（一鍵設成首頁與 SmartTube 切換）</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jimmy568555-code.github.io/tvbox/qrcode.jpg</image:loc>
+      <image:title>內建 QR Code 掃碼下載與更新系統畫面</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jimmy568555-code.github.io/tvbox/help2.png</image:loc>
+      <image:title>電視盒播放方法：遙控器選台、九宮格記憶與播放器切換圖解</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jimmy568555-code.github.io/tvbox/Help6_TVBOX.png</image:loc>
+      <image:title>X96 與全志 H618 / H728 安卓電視盒硬體規格介紹</image:title>
+    </image:image>
   </url>
 </urlset>
