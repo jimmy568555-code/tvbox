@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jimmy568555-code.github.io/tvbox/sitemap.xml
