@@ -1290,5 +1290,42 @@
             }
         })();
     </script>
+
+
+<!-- 網頁防右鍵與防存檔保護（保留圖片點擊放大功能） -->
+<style>
+  /* 禁止選取文字 */
+  body {
+    -webkit-user-select: none; /* Safari */
+    -moz-user-select: none;    /* Firefox */
+    -ms-user-select: none;     /* IE10+/Edge */
+    user-select: none;         /* 標準語法 */
+  }
+  /* 禁止圖片拖曳到桌面存檔，但保留點擊放大功能 */
+  img {
+    -webkit-user-drag: none;
+  }
+</style>
+
+<script>
+  // 1. 禁止滑鼠右鍵選單
+  document.addEventListener('contextmenu', function(e) {
+    e.preventDefault();
+  });
+
+  // 2. 禁止常見存檔、複製與檢視原始碼快捷鍵
+  document.addEventListener('keydown', function(e) {
+    // 阻擋 Ctrl+S (另存新檔)、Ctrl+U (檢視原始碼)、Ctrl+C (複製)、Ctrl+P (列印)
+    if (e.ctrlKey && (e.key === 's' || e.key === 'S' || e.key === 'u' || e.key === 'U' || e.key === 'c' || e.key === 'C' || e.key === 'p' || e.key === 'P')) {
+      e.preventDefault();
+    }
+    // 阻擋 F12 與 Ctrl+Shift+I (開發者工具)
+    if (e.key === 'F12' || (e.ctrlKey && e.shiftKey && (e.key === 'I' || e.key === 'i'))) {
+      e.preventDefault();
+    }
+  });
+</script>
+
+
 </body>
 </html>
